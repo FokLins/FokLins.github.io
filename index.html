@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FokLins — Lineage 2 Aden Tracker</title>
+    <link rel="icon" type="image/svg+xml" href="https://l2central.info/upload/db/3f2f/c055df2938cde6da63d4761d3eac7db1.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <img src="https://l2central.info/upload/db/3f2f/c055df2938cde6da63d4761d3eac7db1.svg" alt="Emblem">
+                <span>FokLins • L2 Aden</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-btn active">Главная</a>
+                <a href="farm.html" class="nav-btn">Фарм и профит</a>
+                <a href="wishes.html" class="nav-btn">Хотелки</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-card">
+            <div class="hero-info">
+                <div class="emblem-wrapper">
+                    <img src="https://l2central.info/upload/db/3f2f/c055df2938cde6da63d4761d3eac7db1.svg" alt="FokLins Emblem">
+                </div>
+                <div>
+                    <div class="char-badges">
+                        <span class="badge gold">Lineage 2 Main • Replica</span>
+                        <span class="badge">Сервер: Aden</span>
+                        <span class="badge">Топ-10 класса</span>
+                    </div>
+                    <h1 class="char-title">FokLins — Dark Summoner</h1>
+                    <p class="char-subtitle">Уровень 115 • Основной спот: Нейтральная Зона (112) / Свержение (Дэрил)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Средний доход в день</div>
+                <div class="stat-value accent">~300 000 000</div>
+                <div class="stat-sub">Основа + твин (100–120кк)</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Фарм в Нейтральной Зоне</div>
+                <div class="stat-value">~10 000 000 / ч</div>
+                <div class="stat-sub">Кап скорости магии достигнут</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Баланс монет Эйнхасад</div>
+                <div class="stat-value">13 000</div>
+                <div class="stat-sub">Без доната</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Активных целей (Хотелки)</div>
+                <div class="stat-value" id="stat-wishes-count">—</div>
+                <div class="stat-sub">Приоритет: Буст и Адена</div>
+            </div>
+        </section>
+
+        <h2 class="section-heading">Разделы трекера</h2>
+        <section class="modules-grid">
+            <a href="farm.html" class="module-card">
+                <div>
+                    <div class="module-header">
+                        <span class="module-title">Учет фарма и профита</span>
+                        <span class="module-arrow">→</span>
+                    </div>
+                    <p class="module-desc">Фиксация ежедневного дохода Адены по датам и локациям, учет фарма твина и статистика за месяц.</p>
+                </div>
+                <div class="module-meta" id="last-farm-meta">Последняя запись: загрузка...</div>
+            </a>
+
+            <a href="wishes.html" class="module-card">
+                <div>
+                    <div class="module-header">
+                        <span class="module-title">Список «Хотелки»</span>
+                        <span class="module-arrow">→</span>
+                    </div>
+                    <p class="module-desc">Планировщик апгрейдов: АТТ 300 (3 млрд), заточка рубахи/диадемы, апгрейд книги артефактов и агатионов +3.</p>
+                </div>
+                <div class="module-meta" id="top-wish-meta">Ближайшая цель: загрузка...</div>
+            </a>
+        </section>
+
+        <section class="gear-box">
+            <h2 class="section-heading">Текущий основной сетап</h2>
+            <div class="gear-list">
+                <div class="gear-pill">Оружие <span>+30</span> (Воздух)</div>
+                <div class="gear-pill">Сет брони <span>+10</span></div>
+                <div class="gear-pill">Маска Серении <span>+9</span></div>
+                <div class="gear-pill">Радужная Диадема Мага <span>+5</span></div>
+                <div class="gear-pill">Плащ Адена <span>+7</span></div>
+                <div class="gear-pill">Толстая Кожаная Рубаха Дракона <span>+4</span></div>
+                <div class="gear-pill">Улучш. Браслет Карли <span>+5</span></div>
+                <div class="gear-pill">Талисман Бенира <span>Ур. 12</span></div>
+                <div class="gear-pill">Талисман Защиты <span>Ур. 10</span></div>
+                <div class="gear-pill">Ожерелье Валакаса <span>(Кристалл +3%)</span></div>
+                <div class="gear-pill">Серьга Ангела <span>+8</span> (Кристалл Евы 5 ур.)</div>
+                <div class="gear-pill">Кольцо Ангела <span>+8</span> (+5% HP / +5% Крит. Маг.)</div>
+                <div class="gear-pill">Агатионы Мага 4 шт. <span>+10</span></div>
+                <div class="gear-pill">Иллюзорная Роза <span>Ур. 5</span></div>
+                <div class="gear-pill">Книга Артефактов <span>Ур. 2</span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Создано @FokLins • Личный трекер прогресса Lineage 2 Main (Aden)
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
